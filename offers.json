@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-03T18:42:20.767720Z",
+  "lastChecked": "2026-12-04T09:53:14.525360Z",
   "offers": [
     {
       "store": "Lidl",
@@ -26,7 +26,7 @@
       "product": "PEPSI MAX, JULMUST",
       "description": "PEPSI • APOTEKARNES • 20p/33cl Olika sorter Jämförpris 15:00 kr/l +pant Lägsta 30-dgrspris 112:00-129:00 kr",
       "price": "99.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FjI86dtS_%2Fp-14.webp&w=600&x1r=0.26&x2r=0.73&y1r=0.61&y2r=0.94&s=f39f4f50062668a15dbec91742656b7a",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FIi_h-TFi%2Fp-14.webp&w=600&x1r=0.26&x2r=0.73&y1r=0.61&y2r=0.94&s=3cdb9528218cb5fb0f4fc1f9d4fc0f63",
       "validFrom": "2026-11-29T23:00:00+0000",
       "validTo": "2026-12-06T22:59:59+0000",
       "key": "Willys:PEPSI MAX, JULMUST:2026-11-29"
@@ -46,7 +46,7 @@
       "product": "LÄSK",
       "description": "COCA-COLA • FANTA • SPRITE • 1,5l • Olika sorter Jämförpris 7:78 kr/l +pant • Max 3 köp/hushåll Lägsta 30-dgrspris 19:40 kr",
       "price": "35.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FDWXSLhTo%2Fp-1.webp&w=600&x1r=0&x2r=0.58&y1r=0.25&y2r=0.61&s=5899dfb2c443c38551ad1b6257d8eb44",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FnFsGQNnW%2Fp-1.webp&w=600&x1r=0.05&x2r=0.56&y1r=0.24&y2r=0.61&s=190d50721bb795c8e641d5f928c6a5e7",
       "validFrom": "2026-11-29T23:00:00+0000",
       "validTo": "2026-12-06T22:59:59+0000",
       "key": "Willys:LÄSK:2026-11-29"
@@ -56,7 +56,7 @@
       "product": "LÄSK",
       "description": "PEPSI • 50cl • Jämförpris 19:08 kr/l +pant • Lägsta 30-dgrspris 12:50 kr",
       "price": "229.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fc0VIfPZo%2Fp-14.webp&w=600&x1r=0.04&x2r=0.32&y1r=0.61&y2r=0.94&s=8d8b7d333b3a2ee6bcf84c03d410285e",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F7jl-IqBS%2Fp-14.webp&w=600&x1r=0.04&x2r=0.32&y1r=0.61&y2r=0.94&s=f1c2ae875df58a4ccfdb49cbc41bba6d",
       "validFrom": "2026-11-08T23:00:00+0000",
       "validTo": "2026-12-25T22:59:59+0000",
       "key": "Willys:LÄSK:2026-11-08"
@@ -76,7 +76,7 @@
       "product": "Läsk",
       "description": "Coca-Cola. 20 x 33 cl. Coca Cola Regular, Zero. Jfr pris 15:08/liter + pant. Max 1 köp/hushåll.",
       "price": "199.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJcaysxsX%2Fp-9.webp&w=600&x1r=0.48&x2r=0.71&y1r=0.05&y2r=0.31&s=ef793aca90930b4db29bf1a0f520a8eb",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FfyAiiRMY%2Fp-9.webp&w=600&x1r=0.482&x2r=0.748&y1r=0.04&y2r=0.3&s=b54aa7e6fdaa0709dbe907e600a4860b",
       "validFrom": "2026-11-29T23:00:00+0000",
       "validTo": "2026-12-06T22:59:59+0000",
       "key": "ICA Kvantum:Läsk:2026-11-29"
@@ -86,7 +86,7 @@
       "product": "Coca Cola 10-pack",
       "description": "SUPERKLIPP 10x33cl. Jfr pris 15:15/liter +pant.",
       "price": "100.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FPflZJbk5%2Fp-12.webp&w=600&x1r=0.651&x2r=0.952&y1r=0.617&y2r=0.939&s=b592933c09d9b94855444ae0d088d69b",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FvsZYK7FZ%2Fp-12.webp&w=600&x1r=0.645&x2r=0.955&y1r=0.615&y2r=0.942&s=8853fe1786efb78da21c7c474f401f6f",
       "validFrom": "2026-11-29T23:00:00+0000",
       "validTo": "2026-12-06T22:59:59+0000",
       "key": "ICA Supermarket:Coca Cola 10-pack:2026-11-29"
@@ -96,7 +96,7 @@
       "product": "Läsk",
       "description": "Coca-Cola, Fanta. 6-pack. 6x33 cl. Jfr pris 20:20/liter + pant.",
       "price": "80.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKcOFlYh2%2Fp-7.webp&w=600&x1r=0.05&x2r=0.94&y1r=0.51&y2r=0.83&s=8be2199f4b660c93eedc2f48792caf3b",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FpJZ6HKGY%2Fp-7.webp&w=600&x1r=0.05&x2r=0.94&y1r=0.51&y2r=0.83&s=bff6b4a6ff37c8f82e441e45a9fa80a4",
       "validFrom": "2026-11-29T23:00:00+0000",
       "validTo": "2026-12-06T22:59:59+0000",
       "key": "ICA Nära:Läsk:2026-11-29"
@@ -104,9 +104,9 @@
     {
       "store": "Coop",
       "product": "Läsk 6-pack",
-      "description": "MAX 2 KÖP/HUSHÅLL.\nPepsi/Zingo. Välj mellan olika sorter. 6x33 cl. Jfr-pris 12:37/liter. Pant tillkommer.",
+      "description": "MAX 2 KÖP/HUSHÅLL. Pepsi/ Zingo. Välj mellan olika sorter. 6x33 cl. Jfr-pris 12:37/liter. Pant tillkommer.",
       "price": "49.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F1yUlLQF5%2Fp-2.webp&w=600&x1r=0.23&x2r=0.395&y1r=0.32&y2r=0.42&s=3168220efdb2d11202acb6529f097aa7",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F2-hn5Rr2%2Fp-3.webp&w=600&x1r=0.09&x2r=0.5&y1r=0.65&y2r=0.78&s=4fe00cb88668cc4f6b025b989259ad1d",
       "validFrom": "2026-12-04T23:00:00+0000",
       "validTo": "2026-12-05T22:59:59+0000",
       "key": "Coop:Läsk 6-pack:2026-12-04"
