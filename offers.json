@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-07T01:48:29.126787Z",
+  "lastChecked": "2026-12-07T11:18:58.788425Z",
   "offers": [
     {
       "store": "Lidl",
@@ -13,6 +13,36 @@
     },
     {
       "store": "Willys",
+      "product": "JULMUST, LÄSK",
+      "description": "APOTEKARNES • PEPSI • 7UP • ZINGO • 1,4-1,5l Olika sorter • Jämförpris 7:33-7:86 kr/l +pant Max 3 köp/hushåll • Lägsta 30-dgrspris 14:90-18:20 kr",
+      "price": "55.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FwHhA4vLO%2Fp-1.webp&w=600&x1r=0.61&x2r=0.98&y1r=0.46&y2r=0.73&s=8da48c7dd3d205d8cd68d9edc10cf295",
+      "validFrom": "2026-12-06T23:00:00+0000",
+      "validTo": "2026-12-13T22:59:59+0000",
+      "key": "Willys:JULMUST, LÄSK:2026-12-06"
+    },
+    {
+      "store": "Willys",
+      "product": "PEPSI MAX, JULMUST",
+      "description": "PEPSI • APOTEKARNES • 20p/33cl\nOlika sorter Jämförpris 15:00 kr/l +pant\nLägsta 30-dgrspris 112:00-129:00 kr",
+      "price": "99.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FbUYXbbAk%2Fp-14.webp&w=600&x1r=0.26&x2r=0.73&y1r=0.61&y2r=0.94&s=e6c8feb7ab2e373ec9601a4b8502cebb",
+      "validFrom": "2026-11-08T23:00:00+0000",
+      "validTo": "2026-12-25T22:59:59+0000",
+      "key": "Willys:PEPSI MAX, JULMUST:2026-11-08"
+    },
+    {
+      "store": "Willys",
+      "product": "LÄSK",
+      "description": "PEPSI • 50cl • Jämförpris 19:08 kr/l +pant\nLägsta 30-dgrspris 12:50 kr",
+      "price": "229.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRcpzR8oS%2Fp-14.webp&w=600&x1r=0.04&x2r=0.31&y1r=0.61&y2r=0.935&s=a45793bbae7887da290ae59d2ead606b",
+      "validFrom": "2026-11-08T23:00:00+0000",
+      "validTo": "2026-12-25T22:59:59+0000",
+      "key": "Willys:LÄSK:2026-11-08"
+    },
+    {
+      "store": "Willys",
       "product": "PEPSI MAX, JULMUST",
       "description": "",
       "price": null,
@@ -22,11 +52,21 @@
       "key": "Willys:PEPSI MAX, JULMUST:2026-12-06"
     },
     {
+      "store": "Willys Hemma",
+      "product": "LÄSK, JULMUST",
+      "description": "7UP • PEPSI • ZINGO • APOTEKARNES 1,4-1,5l • Olika sorter • Jämförpris 7:78-8:34 kr/l +pant • Max 3 köp/hushåll Lägsta 30-dgrspris 15:90-18:83 kr",
+      "price": "35.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FLItxtSzA%2Fp-1.webp&w=600&x1r=0.015&x2r=0.315&y1r=0.64&y2r=0.935&s=252e7530701f29b5929ad23b5feb3f84",
+      "validFrom": "2026-12-06T23:00:00+0000",
+      "validTo": "2026-12-13T22:59:59+0000",
+      "key": "Willys Hemma:LÄSK, JULMUST:2026-12-06"
+    },
+    {
       "store": "ICA Supermarket",
       "product": "Läsk",
       "description": "Coca-Cola, Fanta. 6-pack. 6x33 cl. Jfr pris 16:41/liter + pant.",
       "price": "65.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FZSc8Tceb%2Fp-2.webp&w=600&x1r=0.07&x2r=0.55&y1r=0.04&y2r=0.27&s=74253a4ff8aaee0a1fe4e9f29a9c51cb",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fxybrx237%2Fp-2.webp&w=600&x1r=0.07&x2r=0.55&y1r=0.04&y2r=0.27&s=fa34a4fb1d8a87488e7cd6c64603331d",
       "validFrom": "2026-12-06T23:00:00+0000",
       "validTo": "2026-12-13T22:59:59+0000",
       "key": "ICA Supermarket:Läsk:2026-12-06"
@@ -46,7 +86,7 @@
       "product": "Läsk",
       "description": "Coca-Cola/Fanta/Sprite. Välj mellan olika sorter. 150 cl. Jfr-pris 10:-/liter. Pant tillkommer.",
       "price": "45.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F7r77lz1q%2Fp-6.webp&w=600&x1r=0.65&x2r=0.95&y1r=0.03&y2r=0.25&s=2bd7c3cde7e745c5358a29afd2da429d",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJ22uCo60%2Fp-8.webp&w=600&x1r=0&x2r=0.66&y1r=0&y2r=0.48&s=8f52287a5f80795a330605c74debcae5",
       "validFrom": "2026-12-06T23:00:00+0000",
       "validTo": "2026-12-13T22:59:59+0000",
       "key": "Coop:Läsk:2026-12-06"
