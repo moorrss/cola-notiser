@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-22T08:42:34.516701Z",
+  "lastChecked": "2026-12-22T16:36:30.662543Z",
   "offers": [
     {
       "store": "Supergrossen",
@@ -16,7 +16,27 @@
       "product": "PEPSI MAX, JULMUST",
       "description": "PEPSI • APOTEKARNES • 20p/33cl Olika sorter Jämförpris 15:00 kr/l +pant Lägsta 30-dgrspris 112:00-129:00 kr",
       "price": "99.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FrOKDwu2w%2Fp-17.webp&w=600&x1r=0.258&x2r=0.732&y1r=0.616&y2r=0.942&s=e543b1059ba979fbc337f87d4003e522",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F7ALZ-417%2Fp-17.webp&w=600&x1r=0.25&x2r=0.748&y1r=0.616&y2r=0.942&s=35961fbff355a4a0d4b1a4fc8c7106fd",
+      "validFrom": "2026-11-08T23:00:00+0000",
+      "validTo": "2026-12-25T22:59:59+0000",
+      "key": "Willys:PEPSI MAX, JULMUST:2026-11-08"
+    },
+    {
+      "store": "Willys",
+      "product": "LÄSK",
+      "description": "PEPSI • 50cl • Jämförpris 19:08 kr/l +pant • Lägsta 30-dgrspris 12:50 kr",
+      "price": "229.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F3MKEly_G%2Fp-17.webp&w=600&x1r=0.04&x2r=0.302&y1r=0.612&y2r=0.938&s=73f85ef3f0d3c562a1165a827808a8d8",
+      "validFrom": "2026-11-08T23:00:00+0000",
+      "validTo": "2026-12-25T22:59:59+0000",
+      "key": "Willys:LÄSK:2026-11-08"
+    },
+    {
+      "store": "Willys",
+      "product": "PEPSI MAX, JULMUST",
+      "description": "",
+      "price": null,
+      "image": null,
       "validFrom": "2026-12-16T23:00:00+0000",
       "validTo": "2026-12-25T22:59:59+0000",
       "key": "Willys:PEPSI MAX, JULMUST:2026-12-16"
@@ -26,20 +46,10 @@
       "product": "Läsk",
       "description": "Coca-Cola, Fanta, Sprite. 150 cl. Flera olika sorter. Jfr pris 8:89/liter + pant.",
       "price": "40.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKd6h0b0U%2Fp-10.webp&w=600&x1r=0.03&x2r=0.25&y1r=0.03&y2r=0.29&s=f9961f0afb7178e8555aaaf76d8dfe11",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fv4ybzEK2%2Fp-8.webp&w=600&x1r=0.038&x2r=0.252&y1r=0.046&y2r=0.283&s=9f70d718fcff1218b349de1c15e2b22a",
       "validFrom": "2026-12-20T23:00:00+0000",
       "validTo": "2026-12-27T22:59:59+0000",
       "key": "ICA Kvantum:Läsk:2026-12-20"
-    },
-    {
-      "store": "ICA Supermarket",
-      "product": "Läsk",
-      "description": "Coca-Cola, Fanta, Sprite. 1,5 liter. Flera olika sorter. Jfr pris 10:00/liter + pant.",
-      "price": "45.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FJn9FNgmE%2Fp-11.webp&w=600&x1r=0.49&x2r=0.92&y1r=0.04&y2r=0.28&s=a1c61d9a22ade1aee704e2126a5ecdee",
-      "validFrom": "2026-12-20T23:00:00+0000",
-      "validTo": "2026-12-27T22:59:59+0000",
-      "key": "ICA Supermarket:Läsk:2026-12-20"
     },
     {
       "store": "ICA Supermarket",
@@ -62,21 +72,31 @@
       "key": "ICA Supermarket:Pepsi Max:2026-12-13"
     },
     {
-      "store": "ICA Nära",
+      "store": "ICA Supermarket",
       "product": "Läsk",
-      "description": "Coca-Cola, Fanta, Sprite. 1,5 liter. Gäller flera smaker. Jfr pris 11:67/liter + pant.",
-      "price": "35.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FPmdghd37%2Fp-11.webp&w=600&x1r=0.05&x2r=0.48&y1r=0.41&y2r=0.94&s=61ce57e91249ff2b55c517bd9623d2d4",
+      "description": "Coca-Cola, Fanta, Sprite. 1,5 liter. Flera olika sorter. Jfr pris 10:00/liter + pant.",
+      "price": "45.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRsJ1nnXT%2Fp-11.webp&w=600&x1r=0.49&x2r=0.92&y1r=0.04&y2r=0.28&s=9692e5a85cc62d60fcb28916f1afbe55",
       "validFrom": "2026-12-20T23:00:00+0000",
       "validTo": "2026-12-27T22:59:59+0000",
-      "key": "ICA Nära:Läsk:2026-12-20"
+      "key": "ICA Supermarket:Läsk:2026-12-20"
+    },
+    {
+      "store": "ICA Supermarket",
+      "product": "Pepsi, Zingo, 7up Flak",
+      "description": "Pepsi. 20x33 cl. Jfr pris 12:09/liter +pant.",
+      "price": "399.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FhGUoIGM3%2Fp-1.webp&w=600&x1r=0.038&x2r=0.336&y1r=0.323&y2r=0.523&s=632870bd11d8f6e3b94dcd95f43dc4df",
+      "validFrom": "2026-12-10T23:00:00+0000",
+      "validTo": "2027-03-31T21:59:59+0000",
+      "key": "ICA Supermarket:Pepsi, Zingo, 7up Flak:2026-12-10"
     },
     {
       "store": "Coop X:-TRA",
       "product": "Läsk",
       "description": "Coca-Cola/Fanta/Sprite. Välj mellan olika sorter. 150 cl. Jfr-pris 8:67/liter. Pant tillkommer. Ord. pris 19:40/st.",
       "price": "26.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F103xnrtf%2Fp-6.webp&w=600&x1r=0&x2r=1&y1r=0.56&y2r=0.97&s=7e1a8488be0b04a96e699e6d7c066e4f",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fja_pB66y%2Fp-6.webp&w=600&x1r=0.01&x2r=0.99&y1r=0.56&y2r=0.96&s=eab7808ec1ba516ea90db926e4bab1d4",
       "validFrom": "2026-12-20T23:00:00+0000",
       "validTo": "2026-12-27T22:59:59+0000",
       "key": "Coop X:-TRA:Läsk:2026-12-20"
@@ -93,16 +113,6 @@
     },
     {
       "store": "City Gross",
-      "product": "Pepsi, Julmust",
-      "description": "Pepsi, Apotekarnes. 20x33 cl. Hel låda burkläsk. Olika sorter. Jfr. pris 15:-/lit +pant. Lägsta 30-dgrspris 119:-/förp.",
-      "price": "99.00 SEK",
-      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FCG6GtUhc%2Fp-replacement-vniequ9T-12.webp&w=600&x1r=0.605&x2r=0.975&y1r=0.38&y2r=0.625&s=4015a392344b62081dc1e039c43bcfe2",
-      "validFrom": "2026-12-20T23:00:00+0000",
-      "validTo": "2026-12-27T22:59:59+0000",
-      "key": "City Gross:Pepsi, Julmust:2026-12-20"
-    },
-    {
-      "store": "City Gross",
       "product": "Läsk",
       "description": "Coca-Cola, Fanta, Coca-Cola Zero, Sprite. 1,5 lit. Olika sorter. Jfr. pris 7,87/lit +pant. Ord. pris 19,50-19,95/st. Max 2 köp/ hushåll.",
       "price": "59.00 SEK",
@@ -110,6 +120,16 @@
       "validFrom": "2026-12-20T23:00:00+0000",
       "validTo": "2026-12-27T22:59:59+0000",
       "key": "City Gross:Läsk:2026-12-20"
+    },
+    {
+      "store": "City Gross",
+      "product": "Pepsi, Julmust",
+      "description": "Pepsi, Apotekarnes. 20x33 cl. Hel låda burkläsk. Olika sorter. Jfr. pris 15:-/lit +pant. Lägsta 30-dgrspris 119:-/förp.",
+      "price": "99.00 SEK",
+      "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FCG6GtUhc%2Fp-replacement-vniequ9T-12.webp&w=600&x1r=0.605&x2r=0.975&y1r=0.38&y2r=0.625&s=4015a392344b62081dc1e039c43bcfe2",
+      "validFrom": "2026-12-20T23:00:00+0000",
+      "validTo": "2026-12-27T22:59:59+0000",
+      "key": "City Gross:Pepsi, Julmust:2026-12-20"
     }
   ]
 }
